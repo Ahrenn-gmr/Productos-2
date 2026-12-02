@@ -73,6 +73,8 @@
   <ItemGroup>
     <EmbeddedResource Include="CRUDS,cs.resx">
       <DependentUpon>CRUDS,cs.cs</DependentUpon>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
