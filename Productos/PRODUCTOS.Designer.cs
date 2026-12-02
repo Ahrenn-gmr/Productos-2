@@ -36,12 +36,116 @@ namespace Productos
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.dgvProductos = new System.Windows.Forms.DataGridView();
+			this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+			this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.regresarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.btnAgregar = new System.Windows.Forms.Button();
+			this.btnEditar = new System.Windows.Forms.Button();
+			this.btnEliminar = new System.Windows.Forms.Button();
+			((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).BeginInit();
+			this.menuStrip1.SuspendLayout();
+			this.SuspendLayout();
+			// 
+			// dgvProductos
+			// 
+			this.dgvProductos.AllowUserToAddRows = false;
+			this.dgvProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.dgvProductos.Location = new System.Drawing.Point(12, 47);
+			this.dgvProductos.MultiSelect = false;
+			this.dgvProductos.Name = "dgvProductos";
+			this.dgvProductos.RowTemplate.Height = 24;
+			this.dgvProductos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+			this.dgvProductos.Size = new System.Drawing.Size(570, 203);
+			this.dgvProductos.TabIndex = 0;
+			// 
+			// menuStrip1
+			// 
+			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+									this.salirToolStripMenuItem,
+									this.regresarToolStripMenuItem});
+			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+			this.menuStrip1.Name = "menuStrip1";
+			this.menuStrip1.Size = new System.Drawing.Size(594, 28);
+			this.menuStrip1.TabIndex = 1;
+			this.menuStrip1.Text = "menuStrip1";
+			// 
+			// salirToolStripMenuItem
+			// 
+			this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
+			this.salirToolStripMenuItem.Size = new System.Drawing.Size(50, 24);
+			this.salirToolStripMenuItem.Text = "&Salir";
+			this.salirToolStripMenuItem.Click += new System.EventHandler(this.SalirToolStripMenuItemClick);
+			// 
+			// regresarToolStripMenuItem
+			// 
+			this.regresarToolStripMenuItem.Name = "regresarToolStripMenuItem";
+			this.regresarToolStripMenuItem.Size = new System.Drawing.Size(79, 24);
+			this.regresarToolStripMenuItem.Text = "&Regresar";
+			this.regresarToolStripMenuItem.Click += new System.EventHandler(this.RegresarToolStripMenuItemClick);
+			// 
+			// btnAgregar
+			// 
+			this.btnAgregar.BackColor = System.Drawing.Color.Lime;
+			this.btnAgregar.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnAgregar.Location = new System.Drawing.Point(206, 286);
+			this.btnAgregar.Name = "btnAgregar";
+			this.btnAgregar.Size = new System.Drawing.Size(99, 58);
+			this.btnAgregar.TabIndex = 2;
+			this.btnAgregar.Text = "Agregar";
+			this.btnAgregar.UseVisualStyleBackColor = false;
+			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
+			// 
+			// btnEditar
+			// 
+			this.btnEditar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.btnEditar.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEditar.Location = new System.Drawing.Point(352, 286);
+			this.btnEditar.Name = "btnEditar";
+			this.btnEditar.Size = new System.Drawing.Size(99, 58);
+			this.btnEditar.TabIndex = 3;
+			this.btnEditar.Text = "Editar";
+			this.btnEditar.UseVisualStyleBackColor = false;
+			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
+			// 
+			// btnEliminar
+			// 
+			this.btnEliminar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.btnEliminar.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEliminar.Location = new System.Drawing.Point(483, 286);
+			this.btnEliminar.Name = "btnEliminar";
+			this.btnEliminar.Size = new System.Drawing.Size(99, 58);
+			this.btnEliminar.TabIndex = 4;
+			this.btnEliminar.Text = "Eliminar";
+			this.btnEliminar.UseVisualStyleBackColor = false;
+			this.btnEliminar.Click += new System.EventHandler(this.BtnEliminarClick);
 			// 
 			// PRODUCTOS
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "PRODUCTOS";
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.ClientSize = new System.Drawing.Size(594, 388);
+			this.Controls.Add(this.btnEliminar);
+			this.Controls.Add(this.btnEditar);
+			this.Controls.Add(this.btnAgregar);
+			this.Controls.Add(this.dgvProductos);
+			this.Controls.Add(this.menuStrip1);
+			this.MainMenuStrip = this.menuStrip1;
 			this.Name = "PRODUCTOS";
+			this.Text = "PRODUCTOS";
+			((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).EndInit();
+			this.menuStrip1.ResumeLayout(false);
+			this.menuStrip1.PerformLayout();
+			this.ResumeLayout(false);
+			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button btnEliminar;
+		private System.Windows.Forms.Button btnEditar;
+		private System.Windows.Forms.Button btnAgregar;
+		private System.Windows.Forms.ToolStripMenuItem regresarToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem salirToolStripMenuItem;
+		private System.Windows.Forms.MenuStrip menuStrip1;
+		private System.Windows.Forms.DataGridView dgvProductos;
 	}
 }

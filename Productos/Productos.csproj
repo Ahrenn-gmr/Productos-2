@@ -70,5 +70,16 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AGREGAR.resx">
+      <DependentUpon>AGREGAR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EDITAR.resx">
+      <DependentUpon>EDITAR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRODUCTOS.resx">
+      <DependentUpon>PRODUCTOS.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

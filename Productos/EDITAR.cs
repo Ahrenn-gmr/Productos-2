@@ -17,16 +17,73 @@ namespace Productos
 	/// </summary>
 	public partial class EDITAR : Form
 	{
+		// 1. Propiedades para recibir y enviar los datos
+        public string Clave { get; set; }
+        public string Nombre { get; set; }
+        public decimal Precio { get; set; }
+        public decimal Descuento { get; set; }
+        public int Stock { get; set; }
+        
+        public bool EsEdicion { get; set; }
+        
 		public EDITAR()
 		{
-			//
-			// The InitializeComponent() call is required for Windows Forms designer support.
-			//
 			InitializeComponent();
-			
-			//
-			// TODO: Add constructor code after the InitializeComponent() call.
-			//
+		}
+		
+		//void TextBox3TextChanged(object sender, EventArgs e)
+		//{
+		//}
+		
+		void EDITARLoad(object sender, EventArgs e)
+		{
+			if (EsEdicion)
+            {
+                this.Text = "EDITAR PRODUCTO";
+                // Llenamos las cajas de texto con los datos que llegaron de la fila seleccionada
+                txtClave.Text = Clave;
+                txtNombre.Text = Nombre;
+                txtPrecio.Text = Precio.ToString();
+                txtDescuento.Text = Descuento.ToString();
+                txtStock.Text = Stock.ToString();
+            }
+            else
+            {
+                this.Text = "AGREGAR PRODUCTO";
+            }
+		}
+		
+		void BtnGuardarClick(object sender, EventArgs e)
+		{
+			decimal precioVal;
+		    decimal descuentoVal;
+		    int stockVal;
+		
+		    if (string.IsNullOrWhiteSpace(txtClave.Text) || 
+		        string.IsNullOrWhiteSpace(txtNombre.Text) ||
+		        !decimal.TryParse(txtPrecio.Text, out precioVal) ||
+		        !decimal.TryParse(txtDescuento.Text, out descuentoVal) ||
+		        !int.TryParse(txtStock.Text, out stockVal))
+		    {
+		        MessageBox.Show("Por favor, llena todos los campos correctamente con valores válidos.", 
+		                        "Error de validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+		        return;
+		    }
+		
+		    Clave = txtClave.Text.Trim();
+		    Nombre = txtNombre.Text.Trim();
+		    Precio = precioVal;
+		    Descuento = descuentoVal;
+		    Stock = stockVal;
+		
+		    this.DialogResult = DialogResult.OK;
+		    this.Close();
+		}
+		
+		void BtnCancelarClick(object sender, EventArgs e)
+		{
+			this.DialogResult = DialogResult.Cancel;
+            this.Close();
 		}
 	}
 }
