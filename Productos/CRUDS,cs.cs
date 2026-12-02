@@ -28,5 +28,18 @@ namespace Productos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		void BtnProductosClick(object sender, EventArgs e)
+		{
+			PRODUCTOS formProductos = new PRODUCTOS();
+            formProductos.Show();
+            this.Hide();
+		}
+		
+		void BtnCerrSesClick(object sender, EventArgs e)
+		{
+			MainForm formMain = new MainForm();
+            formMain.Show();
+            this.Close();
+		}
 	}
 }

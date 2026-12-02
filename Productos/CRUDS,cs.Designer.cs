@@ -36,12 +36,42 @@ namespace Productos
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.btnProductos = new System.Windows.Forms.Button();
+			this.btnCerrSes = new System.Windows.Forms.Button();
+			this.SuspendLayout();
+			// 
+			// btnProductos
+			// 
+			this.btnProductos.Location = new System.Drawing.Point(12, 130);
+			this.btnProductos.Name = "btnProductos";
+			this.btnProductos.Size = new System.Drawing.Size(261, 252);
+			this.btnProductos.TabIndex = 0;
+			this.btnProductos.Text = "Productos";
+			this.btnProductos.UseVisualStyleBackColor = true;
+			this.btnProductos.Click += new System.EventHandler(this.BtnProductosClick);
+			// 
+			// btnCerrSes
+			// 
+			this.btnCerrSes.Location = new System.Drawing.Point(414, 130);
+			this.btnCerrSes.Name = "btnCerrSes";
+			this.btnCerrSes.Size = new System.Drawing.Size(261, 252);
+			this.btnCerrSes.TabIndex = 2;
+			this.btnCerrSes.Text = "Cerrar Sesion";
+			this.btnCerrSes.UseVisualStyleBackColor = true;
+			this.btnCerrSes.Click += new System.EventHandler(this.BtnCerrSesClick);
 			// 
 			// CRUDS_cs
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "CRUDS_cs";
+			this.ClientSize = new System.Drawing.Size(687, 487);
+			this.Controls.Add(this.btnCerrSes);
+			this.Controls.Add(this.btnProductos);
 			this.Name = "CRUDS_cs";
+			this.Text = "CRUDS_cs";
+			this.ResumeLayout(false);
 		}
+		private System.Windows.Forms.Button btnCerrSes;
+		private System.Windows.Forms.Button btnProductos;
 	}
 }
